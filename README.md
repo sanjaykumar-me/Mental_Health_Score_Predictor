@@ -426,14 +426,7 @@ Double-click `index.html`, fill in the form and click **Predict score**. The sta
 - How to serve a model with FastAPI and validate input with Pydantic
 - How a front-end talks to an API, and why CORS matters
 
----
 
-## 👤 Author
-
-**[Your name]**
-[Your roll number] · [Course name]
-
----
 
 <div align="center">
 
